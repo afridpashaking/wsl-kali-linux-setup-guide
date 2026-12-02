@@ -2,6 +2,13 @@
 
 A practical guide for installing **Kali Linux** via **WSL (Windows Subsystem for Linux)** on Windows 10/11 and resolving common setup issues.
 
+## Repository Files
+- `README.md` — Main overview and quick-start guide
+- `README.txt` — Plain-text installation and troubleshooting reference
+- `TROUBLESHOOTING.md` — Detailed fixes for common WSL Kali errors
+- `install-wsl-kali.ps1` — PowerShell automation script (run as Administrator)
+- `post-install-kali.sh` — Post-installation update and utility script for Kali
+
 ## Prerequisites
 - Windows 10 (Build 19041+) or Windows 11
 - Administrator PowerShell access
@@ -29,4 +36,4 @@ A practical guide for installing **Kali Linux** via **WSL (Windows Subsystem for
 | Missing tools | Run `sudo apt update && sudo apt install -y kali-linux-default`. |
 | Forgot password | Run `kali config --default-user root` in PowerShell, reset with `passwd <username>` in Kali, then restore your user with `kali config --default-user <username>`. |
 
-See `TROUBLESHOOTING.md` for more details and `README.txt` for a plain-text version.
+See `TROUBLESHOOTING.md` for step-by-step recovery commands.
